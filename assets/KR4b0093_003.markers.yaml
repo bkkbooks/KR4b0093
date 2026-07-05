@@ -3,7 +3,6 @@ seq: 3
 markers:
   front: []
   body:
-  - {type: substitution, offset: 1, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: xml-element, offset: 2, content: '', id: KR4b0093_CHANT_003-bkkxmlele1, name: p, role: open}
   - {type: 'tls:seg', offset: 2, content: '', id: KR4b0093_CHANT_003-1a.1}
   - {type: 'tls:seg', offset: 2, content: '', id: KR4b0093_CHANT_003-1a.2}
@@ -27,4 +26,4 @@ markers:
   - {type: punctuation, offset: 35, content: 。, id: KR4b0093_CHANT_003-bkkpn8}
   - {type: xml-element, offset: 35, content: '', id: KR4b0093_CHANT_003-bkkxmlele8, name: p, role: close}
   back: []
-hash: sha256:05fe082570c162c809e8b53c2b7b18cf3b0054b0e20e996dd0e9b9673cc99282
+hash: sha256:11f56b2a31ecd88eaa62bd748da41f7e5870336df9399b2baef98c37fea56b6d
