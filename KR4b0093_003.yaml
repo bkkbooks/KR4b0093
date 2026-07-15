@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 附錄四孤祭議四孤祭議祭所生父母於門外不如左右邊特為立宮室別祭也通典六九
-  hash: sha256:88dba8f0a0fe7f79bc3ada621903c1ababe745956d950ab27dab535a551a06ff
+  text: 附録四孤祭議四孤祭議祭所生父母於門外不如左右邊特為立宮室別祭也通典六九
+  hash: sha256:4262f2a0afd65e88dfce6b3b3137af299bdfa44537b4e18c495b77d922fad1a2
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR4b0093_CHANT_003-1a.1-h}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR4b0093.xml
-hash: sha256:a230377a1c63e3571fda04eb857ad31d852d51f204c899736cb460babb2da388
+hash: sha256:1684c5a2a94d94cd3fe266fad4976fb04f4f304503bde477e06c8b0b1ebbfc92
